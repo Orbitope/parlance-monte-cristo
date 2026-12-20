@@ -1,6 +1,6 @@
 # Monte Cristo
 
-*The Count of Monte Cristo* as a [Parlance](https://orbitope.com/parlance-releases/)
+*The Count of Monte Cristo* as a [Parlance](https://orbitope.com/parlance/)
 narrative project — a large, hand-authored demonstration of the format at scale.
 
 ```
